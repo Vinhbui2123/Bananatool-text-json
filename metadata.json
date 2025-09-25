@@ -1,0 +1,5 @@
+{
+  "name": "Banana Prompt Generator",
+  "description": "An intelligent tool that converts natural language descriptions in Vietnamese or English into a structured JSON prompt for AI image generation, optimized for the Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
